@@ -1,0 +1,30 @@
+/* CINDER SOWING page shell: one full-bleed canvas, no external assets. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #14100c;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  overflow: hidden;
+}
+#stage {
+  position: fixed; inset: 0;
+  display: grid; place-items: center;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #2b2118 0%, #14100c 62%);
+}
+#sky {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 190, 110, 0.14);
+  cursor: crosshair;
+  background: #87b5d6;
+}
+#hint {
+  position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+  color: rgba(255, 226, 190, 0.72);
+  font-size: 12px; letter-spacing: 0.04em;
+  pointer-events: none; white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+}
